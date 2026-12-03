@@ -3,7 +3,7 @@ let data;
 let uma;
 
 async function setup() {
-    createCanvas(600, 600);
+    createCanvas(1200, 1200);
 
     data = await loadJSON(url);
     print(data);
@@ -12,10 +12,10 @@ async function setup() {
         image: await loadImage("assets/uma_furman.png"),
         x: 100,
         y: 150,
-        width: 180,
-        height: 180,
-        xSpeed: 1,
-        ySpeed: 1
+        width: 100,
+        height: 100,
+        xSpeed: 5,
+        ySpeed: 5
     }
 }
 
@@ -37,9 +37,9 @@ function draw() {
 
     rectMode(CENTER);
     textAlign(CENTER, CENTER);
-    textSize(25);
+    textSize(12);
     textWeight(600);
-    fill("red");
+    fill("green");
     text(data.fact, width /2, height /2, width * 0.8);
 }
 
